@@ -1,0 +1,15 @@
+# 不发布：源代码/脚本/外校参考/本地工具
+autoaim/
+scripts/
+references/
+RUN_OPT_LIVE.sh
+save_version.sh
+*.py
+*.pyc
+__pycache__/
+*.log
+!logs/*.log
+_*
+# 系统
+Thumbs.db
+.DS_Store
